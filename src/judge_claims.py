@@ -70,7 +70,7 @@ def judge_backstory(backstory_text: str, book_name: str):
 def judge_claim_against_chunks(
     claim: str,
     book_name: str,
-    k: int = 5
+    k: int = 2
 ):
     # retrieve evidence 
     chunks = retrieve_evidence(claim, book_name, k)

@@ -51,3 +51,12 @@ def evaluate_training_data(train_data):
 
     accuracy = correct / total if total > 0 else 0
     return accuracy, errors
+
+if __name__ == "__main__": 
+    train_path = "data/train.csv" 
+    train_data = load_training_data(train_path) 
+    train_data = train_data[:5] 
+    accuracy, errors = evaluate_training_data(train_data) 
+    print("\n===== TRAINING RESULTS =====") 
+    print("Accuracy:", accuracy) 
+    print("Errors:", len(errors))

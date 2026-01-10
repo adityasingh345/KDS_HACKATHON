@@ -29,7 +29,7 @@ Backstory:
             claim = line.split(".", 1)[-1].strip()
             claims.append(claim)
 
-    MAX_CLAIMS = 4
+    MAX_CLAIMS = 3
 
     return claims[:MAX_CLAIMS]
 
